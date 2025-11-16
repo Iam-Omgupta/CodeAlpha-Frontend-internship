@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incredible India Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Incredible India – Heritage & Culture</h1>
+    <p>Discover the dance, food, heritage, travel, and culture of every Indian state</p>
+    <nav class="categories">
+      <button data-category="all" class="active">All</button>
+      <button data-category="dance">Dance</button>
+      <button data-category="food">Food</button>
+      <button data-category="heritage">Heritage</button>
+      <button data-category="travel">Travel</button>
+      <button data-category="culture">Culture</button>
+    </nav>
+  </header>
+
+  <main id="gallery" class="gallery"></main>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" />
+    <p id="lightbox-caption"></p>
+    <div class="nav-buttons">
+      <span class="prev">&#10094;</span>
+      <span class="next">&#10095;</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

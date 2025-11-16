@@ -1,0 +1,226 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "dance": { "name": "Kuchipudi", "img": "images/dance/Kuchipudi dance.jpeg" },
+    "food": { "name": "Hyderabadi Biryani", "img": "images/food/biryani.jpeg" },
+    "heritage": { "name": "Charminar", "img": "images/heritage/aph.jpeg" },
+    "travel": { "name": "Araku Valley – Visakhapatnam", "img": "images/tourism/apt.jpeg" },
+    "culture": { "name": "Lepakshi Art", "img": "images/culture/apc.jpeg" }
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "dance": { "name": "Ponung", "img": "images/dance/ponug.jpeg" },
+    "food": { "name": "Thukpa", "img": "images/food/th.jpeg" },
+    "heritage": { "name": "Tawang Monastery", "img": "images/heritage/taph.jpeg" },
+    "travel": { "name": "Ziro Valley", "img": "images/tourism/arpt.jpeg" },
+    "culture": { "name": "Tribal Culture", "img": "images/culture/arpc.jpeg" }
+  },
+  {
+    "state": "Assam",
+    "dance": { "name": "Bihu", "img": "images/dance/assam.jpeg" },
+    "food": { "name": "Assam Fish Curry", "img": "images/food/assamfish.jpeg" },
+    "heritage": { "name": "Kamakhya Temple", "img": "images/heritage/assamh.jpeg" },
+    "travel": { "name": "Majuli Island", "img": "images/tourism/assamt.jpeg" },
+    "culture": { "name": "Bihu Celebration", "img": "images/culture/ac.jpeg" }
+  },
+  {
+    "state": "Bihar",
+    "dance": { "name": "Jhijhiya", "img": "images/dance/bihar.jpeg" },
+    "food": { "name": "Litti Chokha", "img": "images/food/lc.jpeg" },
+    "heritage": { "name": "Nalanda University", "img": "images/heritage/biharh.jpeg" },
+    "travel": { "name": "Bodh Gaya", "img": "images/tourism/bt.jpeg" },
+    "culture": { "name": "Madhubani Art", "img": "images/culture/bhc.jpeg" }
+  },
+  {
+    "state": "Chhattisgarh",
+    "dance": { "name": "Panthi", "img": "images/dance/panthi.jpeg" },
+    "food": { "name": "Chila", "img": "images/food/chila.jpeg" },
+    "heritage": { "name": "Bastar Palace", "img": "images/heritage/chh.jpeg" },
+    "travel": { "name": "Chitrakote Falls", "img": "images/tourism/chht.jpeg" },
+    "culture": { "name": "Tribal Handicraft", "img": "images/culture/chc.jpeg" }
+  },
+  {
+    "state": "Goa",
+    "dance": { "name": "Fugdi", "img": "images/dance/fugdi.jpeg" },
+    "food": { "name": "Goan Fish Curry", "img": "images/food/goafish.jpeg" },
+    "heritage": { "name": "Basilica of Bom Jesus", "img": "images/heritage/goa.jpeg" },
+    "travel": { "name": "Baga Beach", "img": "images/tourism/goat.jpeg" },
+    "culture": { "name": "Carnival", "img": "images/culture/goac.jpeg" }
+  },
+  {
+    "state": "Gujarat",
+    "dance": { "name": "Garba", "img": "images/dance/gj.jpeg" },
+    "food": { "name": "Dhokla", "img": "images/food/dhokla.jpeg" },
+    "heritage": { "name": "Somnath Temple", "img": "images/heritage/gjth.jpeg" },
+    "travel": { "name": "Rann of Kutch", "img": "images/tourism/gjt.jpeg" },
+    "culture": { "name": "Navratri Festival", "img": "images/culture/gjc.jpeg" }
+  },
+  {
+    "state": "Haryana",
+    "dance": { "name": "Phag", "img": "images/dance/phag.jpeg" },
+    "food": { "name": "Bajra Khichdi", "img": "images/food/bajra khi.jpeg" },
+    "heritage": { "name": "Brahma Sarovar", "img": "images/heritage/hrh.jpeg" },
+    "travel": { "name": "Morni Hills", "img": "images/tourism/hrt.jpeg" },
+    "culture": { "name": "Folk Music", "img": "images/culture/hrc.jpeg" }
+  },
+  {
+    "state": "Himachal Pradesh",
+    "dance": { "name": "Nati", "img": "images/dance/hp.jpeg" },
+    "food": { "name": "Siddu", "img": "images/food/siddu.jpeg" },
+    "heritage": { "name": "Kangra Fort", "img": "images/heritage/hph.jpeg" },
+    "travel": { "name": "Manali", "img": "images/tourism/hpt.jpeg" },
+    "culture": { "name": "Kullu Dussehra", "img": "images/culture/hpc.jpeg" }
+  },
+  {
+    "state": "Jharkhand",
+    "dance": { "name": "Chhau", "img": "images/dance/chhau.jpeg" },
+    "food": { "name": "Thekua", "img": "images/food/thekua.jpeg" },
+    "heritage": { "name": "Rajrappa Temple", "img": "images/heritage/jhh.jpeg" },
+    "travel": { "name": "Betla National Park", "img": "images/tourism/jht.jpeg" },
+    "culture": { "name": "Sarhul Festival", "img": "images/culture/jhc.jpeg" }
+  },
+  {
+    "state": "Karnataka",
+    "dance": { "name": "Yakshagana", "img": "images/dance/yakshagan.jpeg" },
+    "food": { "name": "Bisi Bele Bath", "img": "images/food/bisi k.jpeg" },
+    "heritage": { "name": "Hampi", "img": "images/heritage/khh.jpeg" },
+    "travel": { "name": "Coorg", "img": "images/tourism/krt.jpeg" },
+    "culture": { "name": "Mysore Dussehra", "img": "images/culture/krc.jpeg" }
+  },
+  {
+    "state": "Kerala",
+    "dance": { "name": "Kathakali", "img": "images/dance/kathakali.jpeg" },
+    "food": { "name": "Appam with Stew", "img": "images/food/assamf.jpeg" },
+    "heritage": { "name": "Padmanabhapuram Palace", "img": "images/heritage/kerlah.jpeg" },
+    "travel": { "name": "Alleppey Backwaters", "img": "images/tourism/kert.jpeg" },
+    "culture": { "name": "Onam Festival", "img": "images/culture/kerc.jpeg" }
+  },
+  {
+    "state": "Madhya Pradesh",
+    "dance": { "name": "Matki", "img": "images/dance/mp.jpeg" },
+    "food": { "name": "Poha Jalebi", "img": "images/food/poha.jpeg" },
+    "heritage": { "name": "Sanchi Stupa", "img": "images/heritage/mph.jpeg" },
+    "travel": { "name": "Khajuraho", "img": "images/tourism/mpt.jpeg" },
+    "culture": { "name": "Gond Painting", "img": "images/culture/mpc.jpeg" }
+  },
+  {
+    "state": "Maharashtra",
+    "dance": { "name": "Lavani", "img": "images/dance/mh.jpeg" },
+    "food": { "name": "Pav Bhaji", "img": "images/food/pav.jpeg" },
+    "heritage": { "name": "Ajanta Caves", "img": "images/heritage/mhh.jpeg" },
+    "travel": { "name": "Lonavala", "img": "images/tourism/mht.jpeg" },
+    "culture": { "name": "Ganesh Chaturthi", "img": "images/culture/mhc.jpeg" }
+  },
+  {
+    "state": "Manipur",
+    "dance": { "name": "Manipuri", "img": "images/dance/manipur.jpeg" },
+    "food": { "name": "Eromba", "img": "images/food/eroma.jpeg" },
+    "heritage": { "name": "Kangla Fort", "img": "images/heritage/manih.jpeg" },
+    "travel": { "name": "Loktak Lake", "img": "images/tourism/manit.jpeg" },
+    "culture": { "name": "Sangai Festival", "img": "images/culture/manc.jpeg" }
+  },
+  {
+    "state": "Meghalaya",
+    "dance": { "name": "Shad Suk Mynsiem", "img": "images/dance/myd.jpg" },
+    "food": { "name": "Jadoh", "img": "images/food/jadoh.jpeg" },
+    "heritage": { "name": "Living Root Bridge", "img": "images/heritage/meghh.jpeg" },
+    "travel": { "name": "Cherrapunji", "img": "images/tourism/megt.jpeg" },
+    "culture": { "name": "Wangala Festival", "img": "images/culture/megc.jpeg" }
+  },
+  {
+    "state": "Mizoram",
+    "dance": { "name": "Cheraw", "img": "images/dance/mizoram.jpeg" },
+    "food": { "name": "Bai", "img": "images/food/bai.jpeg" },
+    "heritage": { "name": "Solomon Temple", "img": "images/heritage/shhmizo.jpeg" },
+    "travel": { "name": "Aizawl", "img": "images/tourism/mizt.jpeg" },
+    "culture": { "name": "Chapchar Kut", "img": "images/culture/mizc.jpeg" }
+  },
+  {
+    "state": "Nagaland",
+    "dance": { "name": "Hornbill Dance", "img": "images/dance/nagaland.jpeg" },
+    "food": { "name": "Smoked Pork", "img": "images/food/smoked n.jpeg" },
+    "heritage": { "name": "Kisama Heritage Village", "img": "images/heritage/nagah.jpeg" },
+    "travel": { "name": "Kohima", "img": "images/tourism/nagt.jpeg" },
+    "culture": { "name": "Hornbill Festival", "img": "images/culture/nagc.jpeg" }
+  },
+  {
+    "state": "Odisha",
+    "dance": { "name": "Odissi", "img": "images/dance/Odissi dance.jpeg" },
+    "food": { "name": "Dalma", "img": "images/food/dalma.jpeg" },
+    "heritage": { "name": "Konark Sun Temple", "img": "images/heritage/odh.jpeg" },
+    "travel": { "name": "Puri Beach", "img": "images/tourism/odt.jpeg" },
+    "culture": { "name": "Rath Yatra", "img": "images/culture/odc.jpeg" }
+  },
+  {
+    "state": "Punjab",
+    "dance": { "name": "Bhangra", "img": "images/dance/pnbd.jpg" },
+    "food": { "name": "Sarson da Saag", "img": "images/food/pnbs.jpeg" },
+    "heritage": { "name": "Golden Temple", "img": "images/heritage/pnbh.jpeg" },
+    "travel": { "name": "Wagah Border", "img": "images/tourism/pnbt.jpeg" },
+    "culture": { "name": "Lohri Festival", "img": "images/culture/pnbc.jpeg" }
+  },
+  {
+    "state": "Rajasthan",
+    "dance": { "name": "Ghoomar", "img": "images/dance/rajasthan.jpeg" },
+    "food": { "name": "Dal Baati Churma", "img": "images/food/raj.jpeg" },
+    "heritage": { "name": "Amer Fort", "img": "images/heritage/rajh.jpeg" },
+    "travel": { "name": "Jaisalmer", "img": "images/tourism/rajt.jpeg" },
+    "culture": { "name": "Desert Festival", "img": "images/culture/rajc.jpeg" }
+  },
+  {
+    "state": "Sikkim",
+    "dance": { "name": "Mask Dance", "img": "images/dance/maskdance.jpeg" },
+    "food": { "name": "Momos", "img": "images/food/sikkim.jpeg" },
+    "heritage": { "name": "Rumtek Monastery", "img": "images/heritage/sikkim.jpeg" },
+    "travel": { "name": "Gangtok", "img": "images/tourism/skt.jpeg" },
+    "culture": { "name": "Losar Festival", "img": "images/culture/skc.jpeg" }
+  },
+  {
+    "state": "Tamil Nadu",
+    "dance": { "name": "Bharatanatyam", "img": "images/dance/bhd.jpg" },
+    "food": { "name": "Dosa", "img": "images/food/dosa.jpeg" },
+    "heritage": { "name": "Meenakshi Temple", "img": "images/heritage/tnh.jpeg" },
+    "travel": { "name": "Ooty", "img": "images/tourism/tnt.jpeg" },
+    "culture": { "name": "Pongal", "img": "images/culture/tnc.jpeg" }
+  },
+  {
+    "state": "Telangana",
+    "dance": { "name": "Perini", "img": "images/dance/perini.jpeg" },
+    "food": { "name": "Sarva Pindi", "img": "images/food/sarva.jpeg" },
+    "heritage": { "name": "Golconda Fort", "img": "images/heritage/telh.jpeg" },
+    "travel": { "name": "Warangal Fort", "img": "images/tourism/telt.jpeg" },
+    "culture": { "name": "Bonalu", "img": "images/culture/telc.jpeg" }
+  },
+  {
+    "state": "Tripura",
+    "dance": { "name": "Hozagiri", "img": "images/dance/ho.jpg" },
+    "food": { "name": "Mui Borok", "img": "images/food/mui.jpeg" },
+    "heritage": { "name": "Neermahal", "img": "images/heritage/trih.jpeg" },
+    "travel": { "name": "Agartala", "img": "images/tourism/trit.jpeg" },
+    "culture": { "name": "Kharchi Puja", "img": "images/culture/tric.jpeg" }
+  },
+  {
+    "state": "Uttar Pradesh",
+    "dance": { "name": "Kathak", "img": "images/dance/up.jpeg" },
+    "food": { "name": "Tunday Kebab", "img": "images/food/chaat up.jpeg" },
+    "heritage": { "name": "Taj Mahal", "img": "images/heritage/taj.jpeg" },
+    "travel": { "name": "Varanasi Ghats", "img": "images/tourism/upt.jpeg" },
+    "culture": { "name": "Holi in Vrindavan", "img": "images/culture/upc.jpeg" }
+  },
+  {
+    "state": "Uttarakhand",
+    "dance": { "name": "Jhora", "img": "images/dance/jhora.jpeg" },
+    "food": { "name": "Bhatt ki Churdkani", "img": "images/food/uk.jpeg" },
+    "heritage": { "name": "Kedarnath Temple", "img": "images/heritage/kedarjoi.jpeg" },
+    "travel": { "name": "Nainital", "img": "images/tourism/ukt.jpeg" },
+    "culture": { "name": "Nanda Devi Fair", "img": "images/culture/ukc.jpeg" }
+  },
+  {
+    "state": "West Bengal",
+    "dance": { "name": "Chhau", "img": "images/dance/chhau.jpeg" },
+    "food": { "name": "Rasgulla", "img": "images/food/wp.jpeg" },
+    "heritage": { "name": "Victoria Memorial", "img": "images/heritage/wp.jpeg" },
+    "travel": { "name": "Darjeeling", "img": "images/tourism/wbt.jpeg" },
+    "culture": { "name": "Durga Puja", "img": "images/culture/wbc.jpeg" }
+  }
+]
